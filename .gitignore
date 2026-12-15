@@ -1,0 +1,37 @@
+# Dependências (reinstaláveis via npm install)
+node_modules/
+
+# Build de produção e cache do Vite / TypeScript
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+
+# Variáveis de ambiente (evita subir configurações locais ou chaves)
+.env
+.env.local
+.env.*.local
+
+# Logs de execução e gerenciadores de pacote
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editores e IDEs
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Arquivos temporários do sistema operacional
+Thumbs.db
+Desktop.ini
+.DS_Store
